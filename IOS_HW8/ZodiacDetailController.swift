@@ -14,11 +14,10 @@ class ZodiacDetailController: UIViewController {
     @IBOutlet weak var detailDatesLabel: UILabel!
     @IBOutlet weak var detailDescLabel: UILabel!
     @IBOutlet weak var detailFamousesLabel: UILabel!
+    @IBOutlet weak var detailSymbolLabel: UILabel!
     
     var givenZodiac: ZodiacSign?
-    
-    
-    
+
     override func viewDidLoad() {
         super.viewDidLoad()
         // Do any additional setup after loading the view.
@@ -28,6 +27,7 @@ class ZodiacDetailController: UIViewController {
         if let z = givenZodiac {
             detailImageView.image = UIImage(named: z.imageLink)
             detailNameLabel.text = z.name
+            detailSymbolLabel.text = z.symbol
             detailDescLabel.text = z.description
             detailDatesLabel.text = z.dates
             detailFamousesLabel.text = z.famousPeople
