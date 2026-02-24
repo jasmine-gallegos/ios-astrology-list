@@ -6,34 +6,7 @@
 	objectVersion = 77;
 	objects = {
 
-/* Begin PBXBuildFile section */
-		11333A272F4E3CEE00A58E5A /* Virgo.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 11333A262F4E3CEE00A58E5A /* Virgo.jpeg */; };
-		11333A282F4E3CEE00A58E5A /* Aquarius.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 11333A1B2F4E3CEE00A58E5A /* Aquarius.jpeg */; };
-		11333A292F4E3CEE00A58E5A /* Taurus.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 11333A252F4E3CEE00A58E5A /* Taurus.jpeg */; };
-		11333A2A2F4E3CEE00A58E5A /* Gemini.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 11333A1F2F4E3CEE00A58E5A /* Gemini.jpeg */; };
-		11333A2B2F4E3CEE00A58E5A /* Libra.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 11333A212F4E3CEE00A58E5A /* Libra.jpeg */; };
-		11333A2C2F4E3CEE00A58E5A /* Aries.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 11333A1C2F4E3CEE00A58E5A /* Aries.jpg */; };
-		11333A2D2F4E3CEE00A58E5A /* Sagittarius.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 11333A232F4E3CEE00A58E5A /* Sagittarius.jpeg */; };
-		11333A2E2F4E3CEE00A58E5A /* Leo.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 11333A202F4E3CEE00A58E5A /* Leo.jpeg */; };
-		11333A2F2F4E3CEE00A58E5A /* Scorpio.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 11333A242F4E3CEE00A58E5A /* Scorpio.jpeg */; };
-		11333A302F4E3CEE00A58E5A /* Pisces.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 11333A222F4E3CEE00A58E5A /* Pisces.jpeg */; };
-		11333A312F4E3CEE00A58E5A /* Cancer.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 11333A1D2F4E3CEE00A58E5A /* Cancer.jpeg */; };
-		11333A322F4E3CEE00A58E5A /* Capricorn.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = 11333A1E2F4E3CEE00A58E5A /* Capricorn.jpeg */; };
-/* End PBXBuildFile section */
-
 /* Begin PBXFileReference section */
-		11333A1B2F4E3CEE00A58E5A /* Aquarius.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = Aquarius.jpeg; sourceTree = "<group>"; };
-		11333A1C2F4E3CEE00A58E5A /* Aries.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = Aries.jpg; sourceTree = "<group>"; };
-		11333A1D2F4E3CEE00A58E5A /* Cancer.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = Cancer.jpeg; sourceTree = "<group>"; };
-		11333A1E2F4E3CEE00A58E5A /* Capricorn.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = Capricorn.jpeg; sourceTree = "<group>"; };
-		11333A1F2F4E3CEE00A58E5A /* Gemini.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = Gemini.jpeg; sourceTree = "<group>"; };
-		11333A202F4E3CEE00A58E5A /* Leo.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = Leo.jpeg; sourceTree = "<group>"; };
-		11333A212F4E3CEE00A58E5A /* Libra.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = Libra.jpeg; sourceTree = "<group>"; };
-		11333A222F4E3CEE00A58E5A /* Pisces.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = Pisces.jpeg; sourceTree = "<group>"; };
-		11333A232F4E3CEE00A58E5A /* Sagittarius.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = Sagittarius.jpeg; sourceTree = "<group>"; };
-		11333A242F4E3CEE00A58E5A /* Scorpio.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = Scorpio.jpeg; sourceTree = "<group>"; };
-		11333A252F4E3CEE00A58E5A /* Taurus.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = Taurus.jpeg; sourceTree = "<group>"; };
-		11333A262F4E3CEE00A58E5A /* Virgo.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = Virgo.jpeg; sourceTree = "<group>"; };
 		11EEF5B02F4E2E08004DE44C /* IOS_HW8.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IOS_HW8.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -69,29 +42,9 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		11333A1A2F4E3CDC00A58E5A /* Static */ = {
-			isa = PBXGroup;
-			children = (
-				11333A1B2F4E3CEE00A58E5A /* Aquarius.jpeg */,
-				11333A1C2F4E3CEE00A58E5A /* Aries.jpg */,
-				11333A1D2F4E3CEE00A58E5A /* Cancer.jpeg */,
-				11333A1E2F4E3CEE00A58E5A /* Capricorn.jpeg */,
-				11333A1F2F4E3CEE00A58E5A /* Gemini.jpeg */,
-				11333A202F4E3CEE00A58E5A /* Leo.jpeg */,
-				11333A212F4E3CEE00A58E5A /* Libra.jpeg */,
-				11333A222F4E3CEE00A58E5A /* Pisces.jpeg */,
-				11333A232F4E3CEE00A58E5A /* Sagittarius.jpeg */,
-				11333A242F4E3CEE00A58E5A /* Scorpio.jpeg */,
-				11333A252F4E3CEE00A58E5A /* Taurus.jpeg */,
-				11333A262F4E3CEE00A58E5A /* Virgo.jpeg */,
-			);
-			path = Static;
-			sourceTree = "<group>";
-		};
 		11EEF5A72F4E2E08004DE44C = {
 			isa = PBXGroup;
 			children = (
-				11333A1A2F4E3CDC00A58E5A /* Static */,
 				11EEF5B22F4E2E08004DE44C /* IOS_HW8 */,
 				11EEF5B12F4E2E08004DE44C /* Products */,
 			);
@@ -169,18 +122,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				11333A272F4E3CEE00A58E5A /* Virgo.jpeg in Resources */,
-				11333A282F4E3CEE00A58E5A /* Aquarius.jpeg in Resources */,
-				11333A292F4E3CEE00A58E5A /* Taurus.jpeg in Resources */,
-				11333A2A2F4E3CEE00A58E5A /* Gemini.jpeg in Resources */,
-				11333A2B2F4E3CEE00A58E5A /* Libra.jpeg in Resources */,
-				11333A2C2F4E3CEE00A58E5A /* Aries.jpg in Resources */,
-				11333A2D2F4E3CEE00A58E5A /* Sagittarius.jpeg in Resources */,
-				11333A2E2F4E3CEE00A58E5A /* Leo.jpeg in Resources */,
-				11333A2F2F4E3CEE00A58E5A /* Scorpio.jpeg in Resources */,
-				11333A302F4E3CEE00A58E5A /* Pisces.jpeg in Resources */,
-				11333A312F4E3CEE00A58E5A /* Cancer.jpeg in Resources */,
-				11333A322F4E3CEE00A58E5A /* Capricorn.jpeg in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

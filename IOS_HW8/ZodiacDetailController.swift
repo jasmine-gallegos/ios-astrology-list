@@ -21,7 +21,6 @@ class ZodiacDetailController: UIViewController {
     
     override func viewDidLoad() {
         super.viewDidLoad()
-
         // Do any additional setup after loading the view.
     }
     
@@ -30,7 +29,7 @@ class ZodiacDetailController: UIViewController {
             detailImageView.image = UIImage(named: z.imageLink)
             detailNameLabel.text = z.name
             detailDescLabel.text = z.description
-            detailDatesLabel.text = "Dates: \(z.dates)"
+            detailDatesLabel.text = z.dates
             detailFamousesLabel.text = z.famousPeople
         }
     }
