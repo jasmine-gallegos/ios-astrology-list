@@ -8,13 +8,32 @@
 import UIKit
 
 class ZodiacDetailController: UIViewController {
-
+    
+    @IBOutlet weak var detailImageView: UIImageView!
+    @IBOutlet weak var detailNameLabel: UILabel!
+    @IBOutlet weak var detailDatesLabel: UILabel!
+    @IBOutlet weak var detailDescLabel: UILabel!
+    @IBOutlet weak var detailFamousesLabel: UILabel!
+    
+    var givenZodiac: ZodiacSign?
+    
+    
+    
     override func viewDidLoad() {
         super.viewDidLoad()
 
         // Do any additional setup after loading the view.
     }
     
+    override func viewWillAppear(_ animated: Bool) {
+        if let z = givenZodiac {
+            detailImageView.image = UIImage(named: z.imageLink)
+            detailNameLabel.text = z.name
+            detailDescLabel.text = z.description
+            detailDatesLabel.text = "Dates: \(z.dates)"
+            detailFamousesLabel.text = z.famousPeople
+        }
+    }
 
     /*
     // MARK: - Navigation

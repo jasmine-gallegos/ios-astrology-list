@@ -9,8 +9,6 @@ import UIKit
 
 class ZodiacTVController: UITableViewController {
     
-    var astrologySigns = ZodiacInfo.astrologySigns
-    
     override func viewDidLoad() {
         super.viewDidLoad()
 
@@ -34,6 +32,7 @@ class ZodiacTVController: UITableViewController {
     }
 
     override func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
+        
         let cell = tableView.dequeueReusableCell(withIdentifier: "basic", for: indexPath)
 
         cell.textLabel?.text = astrologySigns[indexPath.row].name
@@ -88,14 +87,17 @@ class ZodiacTVController: UITableViewController {
     }
     */
 
-    /*
-    // MARK: - Navigation
 
-    // In a storyboard-based application, you will often want to do a little preparation before navigation
+//     MARK: - Navigation
+
+//     In a storyboard-based application, you will often want to do a little preparation before navigation
     override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
-        // Get the new view controller using segue.destination.
-        // Pass the selected object to the new view controller.
+        if let detailViewController = segue.destination as? ZodiacDetailController {
+           if let indexPath = self.tableView.indexPathForSelectedRow {
+               detailViewController.givenZodiac = astrologySigns[indexPath.row]
+           }
+       }
     }
-    */
+         
 
 }

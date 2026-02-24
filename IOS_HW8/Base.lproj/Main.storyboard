@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Qvz-hK-IZs">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="P7z-Gh-qxC">
     <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
         <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
@@ -8,11 +8,30 @@
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
+        <!--Navigation Controller-->
+        <scene sceneID="seA-k5-AJA">
+            <objects>
+                <navigationController id="P7z-Gh-qxC" sceneMemberID="viewController">
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="4Kj-8l-jui">
+                        <rect key="frame" x="0.0" y="118" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <textAttributes key="largeTitleTextAttributes">
+                            <fontDescription key="fontDescription" name="HiraMaruProN-W4" family="Hiragino Maru Gothic ProN" pointSize="0.0"/>
+                        </textAttributes>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="Qvz-hK-IZs" kind="relationship" relationship="rootViewController" id="VSc-7r-JSy"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="s88-Ne-v2w" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1624" y="-1013"/>
+        </scene>
         <!--ZodiacTV Controller-->
         <scene sceneID="1oR-gF-1Qy">
             <objects>
                 <tableViewController id="Qvz-hK-IZs" customClass="ZodiacTVController" customModule="IOS_HW8" customModuleProvider="target" sceneMemberID="viewController">
-                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" id="oG0-Cp-nZA">
+                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" id="oG0-Cp-nZA">
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <color key="backgroundColor" red="0.15544825758399863" green="0.083387679846127799" blue="0.28361328124999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
@@ -27,15 +46,15 @@
                                         <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="pfJ-gr-3FG">
                                             <rect key="frame" x="20" y="0.0" width="353" height="95"/>
                                             <autoresizingMask key="autoresizingMask"/>
-                                            <fontDescription key="fontDescription" name="SavoyeLetPlain" family="Savoye LET" pointSize="40"/>
-                                            <nil key="textColor"/>
+                                            <fontDescription key="fontDescription" name="SavoyeLetPlain" family="Savoye LET" pointSize="50"/>
+                                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                             <nil key="highlightedColor"/>
                                         </label>
                                     </subviews>
                                 </tableViewCellContentView>
                                 <color key="backgroundColor" red="0.5950512112925419" green="0.50228536615746355" blue="0.80402343749999994" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                 <connections>
-                                    <segue destination="idH-1q-aXB" kind="presentation" id="rSr-RU-d8i"/>
+                                    <segue destination="idH-1q-aXB" kind="show" id="C02-h1-FEm"/>
                                 </connections>
                             </tableViewCell>
                         </prototypes>
@@ -44,25 +63,100 @@
                             <outlet property="delegate" destination="Qvz-hK-IZs" id="Udx-sZ-ffh"/>
                         </connections>
                     </tableView>
+                    <navigationItem key="navigationItem" id="LnA-9o-FHG"/>
                 </tableViewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="V2J-se-oTK" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-349" y="-675"/>
+            <point key="canvasLocation" x="-697" y="-1013"/>
         </scene>
         <!--Zodiac Detail Controller-->
         <scene sceneID="bWu-B1-uKx">
             <objects>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="uvM-YG-auZ" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
                 <viewController id="idH-1q-aXB" customClass="ZodiacDetailController" customModule="IOS_HW8" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="yOF-v3-3W8">
-                        <rect key="frame" x="0.0" y="0.0" width="393" height="793"/>
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="x5U-j7-utK">
+                                <rect key="frame" x="40" y="172" width="313" height="200"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="200" id="jEk-gh-Zf5"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="XQA-AJ-d5S">
+                                <rect key="frame" x="149.66666666666666" y="402" width="93.666666666666657" height="40"/>
+                                <fontDescription key="fontDescription" name="HoeflerText-Regular" family="Hoefler Text" pointSize="40"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Dates:" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="nyn-b0-zHG">
+                                <rect key="frame" x="39.333333333333343" y="472" width="314.33333333333326" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Description:" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DVe-gd-IFr">
+                                <rect key="frame" x="39.333333333333343" y="513" width="314.33333333333326" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="desc" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="JON-Tb-J1v">
+                                <rect key="frame" x="39.333333333333343" y="554" width="314.33333333333326" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Famous people with this sign:" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="RyR-OY-B9M">
+                                <rect key="frame" x="39.333333333333343" y="595" width="314.33333333333326" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="insert famouses" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="OCS-R7-hBM">
+                                <rect key="frame" x="39.333333333333343" y="644" width="314.33333333333326" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
                         <viewLayoutGuide key="safeArea" id="qRc-Ho-O0X"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="x5U-j7-utK" firstAttribute="leading" secondItem="qRc-Ho-O0X" secondAttribute="leading" constant="40" id="3el-wD-rVi"/>
+                            <constraint firstItem="OCS-R7-hBM" firstAttribute="width" secondItem="RyR-OY-B9M" secondAttribute="width" id="4UE-sM-bqa"/>
+                            <constraint firstItem="JON-Tb-J1v" firstAttribute="centerX" secondItem="qRc-Ho-O0X" secondAttribute="centerX" id="70e-G2-phD"/>
+                            <constraint firstItem="RyR-OY-B9M" firstAttribute="centerX" secondItem="qRc-Ho-O0X" secondAttribute="centerX" id="7eW-iL-sgb"/>
+                            <constraint firstItem="OCS-R7-hBM" firstAttribute="centerX" secondItem="qRc-Ho-O0X" secondAttribute="centerX" id="BGc-Bl-rgy"/>
+                            <constraint firstItem="XQA-AJ-d5S" firstAttribute="centerX" secondItem="qRc-Ho-O0X" secondAttribute="centerX" id="Fmh-yc-K6U"/>
+                            <constraint firstItem="qRc-Ho-O0X" firstAttribute="trailing" secondItem="x5U-j7-utK" secondAttribute="trailing" constant="40" id="IcW-qb-xfe"/>
+                            <constraint firstItem="JON-Tb-J1v" firstAttribute="top" secondItem="DVe-gd-IFr" secondAttribute="bottom" constant="20" id="K2k-tA-aKe"/>
+                            <constraint firstItem="DVe-gd-IFr" firstAttribute="width" secondItem="nyn-b0-zHG" secondAttribute="width" id="KKg-zs-wML"/>
+                            <constraint firstItem="XQA-AJ-d5S" firstAttribute="top" secondItem="x5U-j7-utK" secondAttribute="bottom" constant="30" id="L3J-Hz-igZ"/>
+                            <constraint firstItem="OCS-R7-hBM" firstAttribute="top" secondItem="RyR-OY-B9M" secondAttribute="bottom" constant="28" id="QwA-Be-2oq"/>
+                            <constraint firstItem="x5U-j7-utK" firstAttribute="top" secondItem="qRc-Ho-O0X" secondAttribute="top" id="Reo-FM-Fo6"/>
+                            <constraint firstItem="nyn-b0-zHG" firstAttribute="width" secondItem="yOF-v3-3W8" secondAttribute="width" multiplier="0.8" id="beW-Ne-Rqw"/>
+                            <constraint firstItem="nyn-b0-zHG" firstAttribute="top" secondItem="XQA-AJ-d5S" secondAttribute="bottom" constant="30" id="fL2-cc-J17"/>
+                            <constraint firstItem="RyR-OY-B9M" firstAttribute="top" secondItem="JON-Tb-J1v" secondAttribute="bottom" constant="20" id="gCI-hq-kyC"/>
+                            <constraint firstItem="DVe-gd-IFr" firstAttribute="centerX" secondItem="qRc-Ho-O0X" secondAttribute="centerX" id="hDp-M6-Y2C"/>
+                            <constraint firstItem="JON-Tb-J1v" firstAttribute="width" secondItem="DVe-gd-IFr" secondAttribute="width" id="lgh-vg-iqx"/>
+                            <constraint firstItem="nyn-b0-zHG" firstAttribute="centerX" secondItem="qRc-Ho-O0X" secondAttribute="centerX" id="p4g-2P-BLU"/>
+                            <constraint firstItem="DVe-gd-IFr" firstAttribute="top" secondItem="nyn-b0-zHG" secondAttribute="bottom" constant="20" id="wZr-AF-O4r"/>
+                            <constraint firstItem="RyR-OY-B9M" firstAttribute="width" secondItem="JON-Tb-J1v" secondAttribute="width" id="zx8-kD-Tjx"/>
+                        </constraints>
                     </view>
+                    <navigationItem key="navigationItem" id="14L-2j-C8N"/>
+                    <connections>
+                        <outlet property="detailDatesLabel" destination="nyn-b0-zHG" id="W8e-mD-B5v"/>
+                        <outlet property="detailDescLabel" destination="JON-Tb-J1v" id="feT-TO-5of"/>
+                        <outlet property="detailFamousesLabel" destination="OCS-R7-hBM" id="HjA-gs-ElW"/>
+                        <outlet property="detailImageView" destination="x5U-j7-utK" id="Uqt-EH-2CS"/>
+                        <outlet property="detailNameLabel" destination="XQA-AJ-d5S" id="Dnm-EF-Lxb"/>
+                    </connections>
                 </viewController>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="uvM-YG-auZ" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="424" y="-675"/>
+            <point key="canvasLocation" x="336.64122137404581" y="-893.66197183098598"/>
         </scene>
     </scenes>
     <resources>
