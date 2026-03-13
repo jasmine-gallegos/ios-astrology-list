@@ -72,7 +72,6 @@
         <!--Zodiac Detail Controller-->
         <scene sceneID="bWu-B1-uKx">
             <objects>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="uvM-YG-auZ" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
                 <viewController id="idH-1q-aXB" customClass="ZodiacDetailController" customModule="IOS_HW8" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="yOF-v3-3W8">
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
@@ -181,8 +180,9 @@
                         <outlet property="detailSymbolLabel" destination="DsV-5t-IBP" id="fgb-Ui-fgX"/>
                     </connections>
                 </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="uvM-YG-auZ" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="250" y="-1013"/>
+            <point key="canvasLocation" x="237" y="-1013"/>
         </scene>
     </scenes>
     <resources>
